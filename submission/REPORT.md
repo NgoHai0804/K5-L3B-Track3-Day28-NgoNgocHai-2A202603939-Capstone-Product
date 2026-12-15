@@ -18,9 +18,9 @@
 
 ## 2. Hợp đồng giữa các phần (CP1)
 
-- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = _(điền)_
-- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: _(điền)_
-- Ma trận bản cuối: `all_pass` = _(điền)_
+- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = `giong_noi, anh_phieu, tri_thuc, tri_nho, hanh_dong` (cả 5 ranh giới đều gãy: `baseline.all_pass = false`)
+- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: `giong_noi-normal-3` ("đê hát hai không bảy"): `"không"` vừa là từ đệm vừa là số `0`, `voice.py` bỏ nhầm nên ra `DH-27` → vi phạm `format:order_id, value:order_id`. `giong_noi-missing-2` cũng gãy (`abstain`) vì mã đọc dở vẫn bị nhận.
+- Ma trận bản cuối: `all_pass` = _(điền sau CP4 khi đã sửa B1–B5)_
 
 ## 3. Trọn chuỗi (CP2)
 

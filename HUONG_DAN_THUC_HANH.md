@@ -15,7 +15,8 @@
 | `TEAM.txt`, `TEAM.md`, slice 40 ca, `preflight` ĐẠT | ✅ xong |
 | Hồ sơ khởi tạo `submission/*` + `INDIVIDUAL/2A202603939.md` | ✅ xong |
 | CP0: 5 dự đoán trong `REPORT.md` + commit khởi tạo | ⏳ còn lại |
-| CP1 → CP6 | ⏳ chưa bắt đầu |
+| CP1: `starter/contracts.py` + `check CP1` ĐẠT + `cp1_contracts.json` | ✅ xong (chưa commit) |
+| CP2 → CP6 | ⏳ chưa bắt đầu |
 
 ---
 
@@ -212,11 +213,11 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 - Một đầu ra có thể vi phạm nhiều mã; mỗi mã ghi một lần.
 
 **Checklist CP1**
-- [ ] `check_contract` xử lý đủ 5 ranh giới, dùng đúng mã vi phạm
-- [ ] `contract_matrix` trả `{matrix, all_pass, failing}` (failing theo thứ tự xuất hiện)
-- [ ] `python run.py contracts` chạy được, đã ghi ranh giới gãy vào REPORT mục 2
-- [ ] `python run.py check CP1` **ĐẠT**
-- [ ] `results/cp1_contracts.json` sinh ra (do `run.py all` hoặc CP1)
+- [x] `check_contract` xử lý đủ 5 ranh giới, dùng đúng mã vi phạm
+- [x] `contract_matrix` trả `{matrix, all_pass, failing}` (failing theo thứ tự xuất hiện)
+- [x] `python run.py contracts` chạy được, đã ghi ranh giới gãy vào REPORT mục 2
+- [x] `python run.py check CP1` **ĐẠT** (59 test)
+- [x] `results/cp1_contracts.json` sinh ra (bản v0: cả 5 ranh giới gãy)
 - [ ] Commit `CP1: contract tests`
 
 ---
