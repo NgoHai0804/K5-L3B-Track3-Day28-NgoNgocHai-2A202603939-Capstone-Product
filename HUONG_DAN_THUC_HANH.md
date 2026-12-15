@@ -20,7 +20,8 @@
 | CP3: `starter/attribution.py` + `check CP3` ĐẠT + `cp3_attribution.json` | ✅ xong (chưa commit/tag) |
 | CP4: sửa `product/*` (B1–B5 + memory) + `starter/compare.py` + `check CP4` ĐẠT | ✅ xong (chưa commit) |
 | CP5: `starter/readiness.py` + `READINESS.md` + cổng **READY** | ✅ xong (chưa commit) |
-| CP6 | ⏳ chưa bắt đầu |
+| CP6: REPORT mục 7 + DEMO_SCRIPT + INDIVIDUAL + `evaluate.py` (D 70/70) | ✅ xong phần viết; còn: link video + commit/tag |
+| `submit-check` | ⏳ còn 2 dòng đỏ: link video + "≥3 thành viên" (cá nhân) |
 
 ---
 
@@ -450,13 +451,14 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - Nộp **URL repo + SHA 40 ký tự** của commit ở tag `nop-d28` lên LMS.
 
 **Checklist CP6**
-- [ ] `DEMO_SCRIPT.md`: đủ 5 nhịp, có thời lượng, có **link video dự phòng**
-- [ ] `INDIVIDUAL/<MSHV>.md` đã điền đủ (không còn `_(điền)_`)
-- [ ] `REPORT.md` mục 1–7 điền đủ, số khớp `results/`
-- [ ] `READINESS.md` điền đủ
-- [ ] `python run.py all` sạch (mọi bước ĐẠT)
-- [ ] `python evaluate.py` chạy xong
-- [ ] `python run.py submit-check` không còn lỗi (ngoài cảnh báo "≥3 thành viên" — xử lý theo hướng dẫn coach)
+- [x] `DEMO_SCRIPT.md`: đủ 5 nhịp, có thời lượng, lệnh live, bảng Q&A
+- [ ] `DEMO_SCRIPT.md`: **dán link video dự phòng** (bạn tự quay nhịp 2 + 3)
+- [x] `INDIVIDUAL/<MSHV>.md` đã điền đủ (không còn `_(điền)_`)
+- [x] `REPORT.md` mục 1–7 điền đủ, số khớp `results/`
+- [x] `READINESS.md` điền đủ
+- [x] `python run.py all` sạch (CP1–CP5 ĐẠT, cổng READY)
+- [x] `python evaluate.py` chạy xong (D = 70/70 trên fixture công khai)
+- [ ] `python run.py submit-check` = SẴN SÀNG NỘP (hiện còn 2 dòng đỏ: link video + "TEAM.md ≥ 3 thành viên" do làm cá nhân)
 - [ ] Commit `CP6: readiness dossier and demo` + tag `nop-d28` + push
 - [ ] Lấy SHA 40 ký tự và nộp LMS
 
@@ -565,10 +567,11 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [ ] `check CP5` ĐẠT · commit `CP5: ...`
 
 ### CP6
-- [ ] `DEMO_SCRIPT.md` 5 nhịp + link video dự phòng
-- [ ] `INDIVIDUAL/<MSHV>.md` điền đủ
-- [ ] `REPORT.md` + `READINESS.md` điền đủ
-- [ ] `run.py all` sạch · `evaluate.py` · `submit-check` (xử lý cảnh báo cá nhân)
+- [x] `DEMO_SCRIPT.md` 5 nhịp + lệnh live + Q&A (chưa dán link video)
+- [x] `INDIVIDUAL/<MSHV>.md` điền đủ
+- [x] `REPORT.md` + `READINESS.md` điền đủ
+- [x] `run.py all` sạch · `evaluate.py` (D 70/70)
+- [ ] `submit-check` (còn: link video + cảnh báo "≥3 thành viên" do cá nhân)
 - [ ] Commit + **tag `nop-d28`** + push · lấy SHA 40 ký tự nộp LMS
 
 ### Trước khi commit (tránh mất điểm)

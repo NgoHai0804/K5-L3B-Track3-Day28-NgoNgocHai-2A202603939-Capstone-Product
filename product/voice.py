@@ -14,8 +14,9 @@ _TOKEN = re.compile(r"[^\s,.!?]+")
 def parse(transcript: str) -> dict:
     """Trả slot theo hợp đồng giong_noi (docs/CONTRACTS.md)."""
     out = {"order_id": None, "confidence": 0.0, "evidence": "", "ask_back": True}
-    m = _WRITTEN.search(transcript)
-    if m:
+    written = list(_WRITTEN.finditer(transcript))
+    if written:
+        m = written[-1]                                # khách tự sửa: mã nói SAU CÙNG là mã thật
         out.update(order_id=f"DH-{m.group(2)}", confidence=0.95, evidence=m.group(0), ask_back=False)
         return out
     low = transcript.lower()
