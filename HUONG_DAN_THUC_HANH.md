@@ -17,7 +17,8 @@
 | CP0: 5 dự đoán trong `REPORT.md` + commit khởi tạo | ⏳ còn lại |
 | CP1: `starter/contracts.py` + `check CP1` ĐẠT + `cp1_contracts.json` | ✅ xong (đã commit) |
 | CP2: `starter/full_chain.py` + `check CP2` ĐẠT + `cp2_chain.json` | ✅ xong (chưa commit) |
-| CP3 → CP6 | ⏳ chưa bắt đầu |
+| CP3: `starter/attribution.py` + `check CP3` ĐẠT + `cp3_attribution.json` | ✅ xong (chưa commit/tag) |
+| CP4 → CP6 | ⏳ chưa bắt đầu |
 
 ---
 
@@ -219,7 +220,7 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 - [x] `python run.py contracts` chạy được, đã ghi ranh giới gãy vào REPORT mục 2
 - [x] `python run.py check CP1` **ĐẠT** (59 test)
 - [x] `results/cp1_contracts.json` sinh ra (bản v0: cả 5 ranh giới gãy)
-- [ ] Commit `CP1: contract tests`
+- [x] Commit `CP1: contract tests`
 
 ---
 
@@ -253,7 +254,7 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 - [x] Wilson trên số ca; cost_per_solved trên số lượt
 - [x] Đã chạy `run.py all`, có `cp2_chain.json` + `traces_before/after.jsonl`
 - [x] `python run.py check CP2` **ĐẠT** (10 test)
-- [ ] Commit `CP2: full-chain metrics`
+- [x] Commit `CP2: full-chain metrics`
 
 ---
 
@@ -287,11 +288,11 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 **Chạy:** `python run.py all` → điền REPORT mục 4.
 
 **Checklist CP3**
-- [ ] `tag_failure` theo đúng thứ tự CHECKER→SENSE→CONTRACT→KNOW→DECIDE→ACT
-- [ ] `normalize_date` đọc 3 dạng ngày
-- [ ] `failure_table` đủ 6 khoá; `failures_by_kind` đúng; `first_fix` chia theo fix_cost
-- [ ] Đã điền REPORT mục 4 (bảng nhãn + first_fix)
-- [ ] `python run.py check CP3` **ĐẠT**
+- [x] `tag_failure` theo đúng thứ tự CHECKER→SENSE→CONTRACT→KNOW→DECIDE→ACT
+- [x] `normalize_date` đọc 3 dạng ngày
+- [x] `failure_table` đủ 6 khoá; `failures_by_kind` đúng; `first_fix` chia theo fix_cost
+- [x] Đã điền REPORT mục 4 (bảng nhãn + first_fix)
+- [x] `python run.py check CP3` **ĐẠT** (45 test)
 - [ ] **Commit + tag `quyloi-d28` + push** (bảng quy lỗi bản v0 TRƯỚC khi sửa):
   ```bash
   python run.py all
@@ -543,11 +544,11 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [ ] `check CP1` ĐẠT · commit `CP1: ...`
 
 ### CP2
-- [ ] `full_chain.py`: 6 hàm con + `summarize_runs`
+- [x] `full_chain.py`: 6 hàm con + `summarize_runs`
 - [ ] `check CP2` ĐẠT · commit `CP2: ...`
 
 ### CP3
-- [ ] `attribution.py`: 5 hàm
+- [x] `attribution.py`: 5 hàm
 - [ ] `check CP3` ĐẠT · commit + **tag `quyloi-d28`** + push
 
 ### CP4

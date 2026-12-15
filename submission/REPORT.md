@@ -38,14 +38,14 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 45 | _(điền sau CP4)_ | _(điền sau CP4)_ |
+| CONTRACT | 6 | _(điền sau CP4)_ | _(điền sau CP4)_ |
+| KNOW | 9 | _(điền sau CP4)_ | _(điền sau CP4)_ |
+| DECIDE | 0 | _(điền sau CP4)_ | _(điền sau CP4)_ |
+| ACT | 0 | _(điền sau CP4)_ | _(điền sau CP4)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
-- Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
+- `first_fix` của bản v0 = `SENSE` (45/1 = 45, cao nhất). Nhóm có theo không, vì sao: **có** — SENSE vừa nhiều nhất vừa rẻ nhất (`fix_cost = 1`), và lỗi đọc mã đơn kéo theo toàn bộ chuỗi sau nên sửa nó cứu nhiều ca nhất trước.
+- Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: bảng v0 chưa thấy lỗi `DECIDE`/`ACT` (đều 0) vì chúng bị SENSE/CONTRACT/KNOW che; sau khi sửa B1 (SENSE), các ca lộ ra sẽ lần lượt lộ tiếp B5 (CONTRACT – ngày `dd-mm-yyyy`), B3 (KNOW – thiếu mốc `valid_to`), rồi B2 (DECIDE – ca độc) và B4 (ACT – ghi trùng khi timeout).
 
 ## 5. Sửa lỗi và so có cặp (CP4)
 
