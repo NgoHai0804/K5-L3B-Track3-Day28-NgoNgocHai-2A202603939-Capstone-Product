@@ -26,13 +26,13 @@
 
 | | Bản v0 | Bản cuối |
 |---|---|---|
-| pass@1 | _(điền)_ | _(điền)_ |
-| pass^3 [CI 95%] | _(điền)_ | _(điền)_ |
-| pass^3 ca đúng / thiếu / độc | _(điền)_ | _(điền)_ |
-| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | _(điền)_ | _(điền)_ |
-| Độ trễ p50 / p95 (ms, mô phỏng) | _(điền)_ | _(điền)_ |
+| pass@1 | 0,50 | _(điền sau CP4)_ |
+| pass^3 [CI 95%] | 0,50 [0,352; 0,648] | _(điền sau CP4)_ |
+| pass^3 ca đúng / thiếu / độc | 0,3667 / 1,0000 / 0,6667 | _(điền sau CP4)_ |
+| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 8,6676 | _(điền sau CP4)_ |
+| Độ trễ p50 / p95 (ms, mô phỏng) | 1190 / 2289 | _(điền sau CP4)_ |
 
-- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: _(điền)_
+- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: bản v0 chỉ đạt pass^3 = 0,50 (thấp hơn nhiều so với việc từng phần qua phần lớn ca hợp đồng khi thử riêng) vì một lỗi ở phần đầu (SENSE) kéo theo tri thức, quyết định, hành động đều sai; ca `missing` đạt 1,0 nhưng `normal` chỉ 0,3667 và `poison` 0,6667.
 
 ## 4. Quy lỗi (CP3)
 

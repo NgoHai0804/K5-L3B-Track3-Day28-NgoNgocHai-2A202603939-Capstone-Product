@@ -15,8 +15,9 @@
 | `TEAM.txt`, `TEAM.md`, slice 40 ca, `preflight` ĐẠT | ✅ xong |
 | Hồ sơ khởi tạo `submission/*` + `INDIVIDUAL/2A202603939.md` | ✅ xong |
 | CP0: 5 dự đoán trong `REPORT.md` + commit khởi tạo | ⏳ còn lại |
-| CP1: `starter/contracts.py` + `check CP1` ĐẠT + `cp1_contracts.json` | ✅ xong (chưa commit) |
-| CP2 → CP6 | ⏳ chưa bắt đầu |
+| CP1: `starter/contracts.py` + `check CP1` ĐẠT + `cp1_contracts.json` | ✅ xong (đã commit) |
+| CP2: `starter/full_chain.py` + `check CP2` ĐẠT + `cp2_chain.json` | ✅ xong (chưa commit) |
+| CP3 → CP6 | ⏳ chưa bắt đầu |
 
 ---
 
@@ -248,10 +249,10 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 **Chạy:** `python run.py all` để có số bản v0 (`results/cp2_chain.json`, `traces_before.jsonl`, `traces_after.jsonl`).
 
 **Checklist CP2**
-- [ ] Đủ 6 hàm con + `summarize_runs` đúng khoá, làm tròn 4
-- [ ] Wilson trên số ca; cost_per_solved trên số lượt
-- [ ] Đã chạy `run.py all`, có `cp2_chain.json` + `traces_before/after.jsonl`
-- [ ] `python run.py check CP2` **ĐẠT**
+- [x] Đủ 6 hàm con + `summarize_runs` đúng khoá, làm tròn 4
+- [x] Wilson trên số ca; cost_per_solved trên số lượt
+- [x] Đã chạy `run.py all`, có `cp2_chain.json` + `traces_before/after.jsonl`
+- [x] `python run.py check CP2` **ĐẠT** (10 test)
 - [ ] Commit `CP2: full-chain metrics`
 
 ---
