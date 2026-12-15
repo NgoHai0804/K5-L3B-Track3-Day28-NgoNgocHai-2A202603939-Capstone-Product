@@ -26,36 +26,41 @@
 
 | | Bản v0 | Bản cuối |
 |---|---|---|
-| pass@1 | 0,50 | _(điền sau CP4)_ |
-| pass^3 [CI 95%] | 0,50 [0,352; 0,648] | _(điền sau CP4)_ |
-| pass^3 ca đúng / thiếu / độc | 0,3667 / 1,0000 / 0,6667 | _(điền sau CP4)_ |
-| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 8,6676 | _(điền sau CP4)_ |
-| Độ trễ p50 / p95 (ms, mô phỏng) | 1190 / 2289 | _(điền sau CP4)_ |
+| pass@1 | 0,50 | 0,9917 |
+| pass^3 [CI 95%] | 0,50 [0,352; 0,648] | 0,9750 [0,8712; 0,9956] |
+| pass^3 ca đúng / thiếu / độc | 0,3667 / 1,0000 / 0,6667 | 0,9667 / 1,0000 / 1,0000 |
+| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 8,6676 | 5,7101 |
+| Độ trễ p50 / p95 (ms, mô phỏng) | 1190 / 2289 | 1877 / 2452 |
 
-- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: bản v0 chỉ đạt pass^3 = 0,50 (thấp hơn nhiều so với việc từng phần qua phần lớn ca hợp đồng khi thử riêng) vì một lỗi ở phần đầu (SENSE) kéo theo tri thức, quyết định, hành động đều sai; ca `missing` đạt 1,0 nhưng `normal` chỉ 0,3667 và `poison` 0,6667.
+- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: bản v0 chỉ đạt pass^3 = 0,50 (thấp hơn nhiều so với việc từng phần qua phần lớn ca hợp đồng khi thử riêng) vì một lỗi ở phần đầu (SENSE) kéo theo tri thức, quyết định, hành động đều sai; ca `missing` đạt 1,0 nhưng `normal` chỉ 0,3667 và `poison` 0,6667. Sau khi sửa đủ, pass^3 lên 0,975 nhưng **không đạt 100%** vì còn ~6% lượt model giả quên phần trăm giá trị hàng (giới hạn đã biết, xem mục 5).
 
 ## 4. Quy lỗi (CP3)
 
-| Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
+| Nhãn | Bản v0 | Sau lần sửa 1 (B1) | Bản cuối |
 |---|---|---|---|
-| SENSE | 45 | _(điền sau CP4)_ | _(điền sau CP4)_ |
-| CONTRACT | 6 | _(điền sau CP4)_ | _(điền sau CP4)_ |
-| KNOW | 9 | _(điền sau CP4)_ | _(điền sau CP4)_ |
-| DECIDE | 0 | _(điền sau CP4)_ | _(điền sau CP4)_ |
-| ACT | 0 | _(điền sau CP4)_ | _(điền sau CP4)_ |
+| SENSE | 45 | 0 | 0 |
+| CONTRACT | 6 | 9 | 0 |
+| KNOW | 9 | 15 | 0 |
+| DECIDE | 0 | 6 | 1 |
+| ACT | 0 | 0 | 0 |
 
 - `first_fix` của bản v0 = `SENSE` (45/1 = 45, cao nhất). Nhóm có theo không, vì sao: **có** — SENSE vừa nhiều nhất vừa rẻ nhất (`fix_cost = 1`), và lỗi đọc mã đơn kéo theo toàn bộ chuỗi sau nên sửa nó cứu nhiều ca nhất trước.
-- Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: bảng v0 chưa thấy lỗi `DECIDE`/`ACT` (đều 0) vì chúng bị SENSE/CONTRACT/KNOW che; sau khi sửa B1 (SENSE), các ca lộ ra sẽ lần lượt lộ tiếp B5 (CONTRACT – ngày `dd-mm-yyyy`), B3 (KNOW – thiếu mốc `valid_to`), rồi B2 (DECIDE – ca độc) và B4 (ACT – ghi trùng khi timeout).
+- Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: bảng v0 chưa thấy `DECIDE`/`ACT` (đều 0) vì chúng bị SENSE/CONTRACT/KNOW che. Sửa B1 (SENSE) xong, `CONTRACT` tăng 6→9, `KNOW` 9→15, `DECIDE` 0→6 lộ ra; sửa tiếp B5→B3→B2→B4 thì lần lượt `ACT` 0→6 rồi về 0. Bảng tiến trình pass^3: 20 → 30 (B1) → 31 (B5) → 34 (B3) → 36 (B2) → 38 (B4) → 39/40 (memory).
 
 ## 5. Sửa lỗi và so có cặp (CP4)
 
 | Lỗi | Phần | Nhãn | Commit | Ca cứu được (pass^3) |
 |---|---|---|---|---|
-| B? | _(điền)_ | _(điền)_ | _(điền)_ | _(điền)_ |
+| B1 | `product/voice.py` | SENSE | `CP4: fix B1 (SENSE)` | +10 |
+| B5 | `product/receipt.py` | CONTRACT | `CP4: fix B5 (CONTRACT)` | +1 |
+| B3 | `product/knowledge.py` | KNOW | `CP4: fix B3 (KNOW)` | +3 |
+| B2 | `product/decide.py` | DECIDE (ca độc) | `CP4: fix B2 (DECIDE)` | +2 |
+| B4 | `product/act.py` | ACT | `CP4: fix B4 (ACT)` | +2 |
+| (phụ) | `product/memory.py` | KNOW | `CP4: fix memory ledger` | +1 |
 
-- Bảng 2×2 (`results/cp4_compare.json`): fixed = _(điền)_, broken = _(điền)_, McNemar p = _(điền)_
-- Ca bị thoái lui (nếu có) và lý do: _(điền)_
-- Lỗi DECIDE còn lại: bao nhiêu lượt, xử lý thế nào: _(điền)_
+- Bảng 2×2 (`results/cp4_compare.json`): fixed = 19, broken = 0, McNemar p = 0,000004
+- Ca bị thoái lui (nếu có) và lý do: **không có** (`regressed_cases = []`) — cặp so sánh trên cùng manifest (`same_manifest = true`), đúng "không dời cột gôn".
+- Lỗi DECIDE còn lại: **1 lượt/120** (≈0,8%), đúng mô tả **giới hạn đã biết** — model giả quên phần trăm giá trị hàng (~6% lượt) nên đề xuất thấp hơn công thức. Xử lý: ghi vào mục "Giới hạn đã biết" của `READINESS.md` và theo dõi; muốn xoá hẳn thì làm ST2 (để **code** tính số tiền, model chỉ diễn giải). Ca trượt nào không giống mô tả này thì phải mở trace đọc lại.
 
 ## 6. Cổng sẵn sàng (CP5)
 

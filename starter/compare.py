@@ -9,19 +9,51 @@ def paired_table(before: dict[str, bool], after: dict[str, bool]) -> dict[str, i
 
     Khoá: both_pass, both_fail, fixed (trượt -> đạt), broken (đạt -> trượt).
     """
-    raise NotImplementedError("compare.paired_table")
+    both_pass = both_fail = fixed = broken = 0
+    for case_id, b in before.items():
+        if case_id not in after:
+            continue
+        a = after[case_id]
+        if b and a:
+            both_pass += 1
+        elif not b and not a:
+            both_fail += 1
+        elif not b and a:
+            fixed += 1
+        else:
+            broken += 1
+    return {"both_pass": both_pass, "both_fail": both_fail, "fixed": fixed, "broken": broken}
 
 
 def mcnemar_exact_p(fixed: int, broken: int) -> float:
     """p-value hai phía của kiểm định McNemar chính xác (nhị thức, p = 0,5). Không có cặp lệch -> 1.0."""
-    raise NotImplementedError("compare.mcnemar_exact_p")
+    n = fixed + broken
+    if n == 0:
+        return 1.0
+    k = min(fixed, broken)
+    tail = sum(comb(n, i) for i in range(k + 1))
+    return min(1.0, 2 * tail * (0.5 ** n))
 
 
 def same_manifest(sha_before: str, sha_after: str, frozen_sha: str) -> bool:
     """Luật "không dời cột gôn": cả hai lần chạy dùng đúng manifest đã đóng băng."""
-    raise NotImplementedError("compare.same_manifest")
+    frozen = (frozen_sha or "").strip()
+    return (sha_before or "").strip() == frozen and (sha_after or "").strip() == frozen
 
 
 def compare_runs(before: dict, after: dict, sha_before: str, sha_after: str, frozen_sha: str) -> dict:
     """before/after: kết quả summarize_runs. Trả bảng so sánh cho results/cp4_compare.json."""
-    raise NotImplementedError("compare.compare_runs")
+    before_cases = before.get("case_pass_hat_k", {}) or {}
+    after_cases = after.get("case_pass_hat_k", {}) or {}
+    paired = paired_table(before_cases, after_cases)
+    regressed = sorted(c for c, ok in before_cases.items()
+                       if ok and not after_cases.get(c, False))
+    return {
+        "same_manifest": same_manifest(sha_before, sha_after, frozen_sha),
+        "paired": paired,
+        "mcnemar_p": round(mcnemar_exact_p(paired["fixed"], paired["broken"]), 6),
+        "delta_pass_hat_k": round(after.get("pass_hat_k", 0.0) - before.get("pass_hat_k", 0.0), 4),
+        "delta_cost_per_solved_vnd": round(
+            after.get("cost_per_solved_vnd", 0.0) - before.get("cost_per_solved_vnd", 0.0), 4),
+        "regressed_cases": regressed,
+    }

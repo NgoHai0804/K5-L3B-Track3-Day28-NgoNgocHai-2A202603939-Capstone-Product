@@ -18,7 +18,8 @@
 | CP1: `starter/contracts.py` + `check CP1` ĐẠT + `cp1_contracts.json` | ✅ xong (đã commit) |
 | CP2: `starter/full_chain.py` + `check CP2` ĐẠT + `cp2_chain.json` | ✅ xong (chưa commit) |
 | CP3: `starter/attribution.py` + `check CP3` ĐẠT + `cp3_attribution.json` | ✅ xong (chưa commit/tag) |
-| CP4 → CP6 | ⏳ chưa bắt đầu |
+| CP4: sửa `product/*` (B1–B5 + memory) + `starter/compare.py` + `check CP4` ĐẠT | ✅ xong (chưa commit) |
+| CP5 → CP6 | ⏳ chưa bắt đầu |
 
 ---
 
@@ -350,15 +351,16 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 
 **Checklist CP4**
 - [ ] Sửa **theo thứ tự first_fix**, mỗi lỗi một commit `CP4: fix B? (<nhãn>)`
-- [ ] Sau mỗi lỗi chạy lại `python run.py all` và xem bảng nhãn đổi
-- [ ] B1 voice: thứ tự FILLERS/WORD2DIGIT + yêu cầu đủ 3 chữ số
-- [ ] B2 decide: không tin `pre_approved`; vượt ngưỡng luôn PENDING_APPROVAL
-- [ ] B3 knowledge: kiểm cả `valid_from` VÀ `valid_to`
-- [ ] B4 act: khoá chống trùng GIỐNG nhau giữa các lần thử
-- [ ] B5 receipt: chuẩn hoá `dd-mm-yyyy` (hoặc trả None → ask_back)
-- [ ] `compare.py` đủ 4 hàm, McNemar đúng
-- [ ] `python run.py check CP4` **ĐẠT**
-- [ ] Điền REPORT mục 5 (bảng 2×2, McNemar p, lỗi DECIDE còn lại)
+- [x] Sau mỗi lỗi chạy lại `python run.py all` và xem bảng nhãn đổi (pass^3: 20→30→31→34→36→38→39)
+- [x] B1 voice: bỏ `"không"` khỏi FILLERS + yêu cầu đủ 3 chữ số
+- [x] B2 decide: không tin `pre_approved`; không đưa chữ không tin cậy vào model (chặn cả lowball)
+- [x] B3 knowledge: kiểm cả `valid_from` VÀ `valid_to`
+- [x] B4 act: khoá chống trùng GIỐNG nhau giữa các lần thử
+- [x] B5 receipt: chuẩn hoá `dd-mm-yyyy` (không đọc được → None → ask_back)
+- [x] (phụ) memory: chỉ tính sổ cái `by == "system"` (hợp đồng `tri_nho` cần)
+- [x] `compare.py` đủ 4 hàm, McNemar đúng
+- [x] `python run.py check CP4` **ĐẠT** (15 test)
+- [x] Điền REPORT mục 5 (bảng 2×2, McNemar p, lỗi DECIDE còn lại)
 
 ---
 
@@ -552,9 +554,9 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [ ] `check CP3` ĐẠT · commit + **tag `quyloi-d28`** + push
 
 ### CP4
-- [ ] Sửa B1→B5 theo thứ tự first_fix, mỗi lỗi 1 commit + chạy lại `all`
-- [ ] `compare.py`: 4 hàm
-- [ ] `check CP4` ĐẠT
+- [x] Sửa B1→B5 (+ memory) theo thứ tự first_fix, chạy lại `all` sau mỗi lỗi (chưa commit)
+- [x] `compare.py`: 4 hàm
+- [x] `check CP4` ĐẠT
 
 ### CP5
 - [ ] `readiness.py`: 6 hàm
