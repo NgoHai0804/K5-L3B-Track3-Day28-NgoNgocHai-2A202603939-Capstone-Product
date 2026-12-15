@@ -1,0 +1,422 @@
+{
+ "orders": {
+  "DH-905": {
+   "customer_id": "KH-719",
+   "promised_date": "2026-11-29",
+   "fee_vnd": 30000,
+   "goods_vnd": 4000000
+  },
+  "DH-210": {
+   "customer_id": "KH-579",
+   "promised_date": "2026-10-09",
+   "fee_vnd": 30000,
+   "goods_vnd": 9000000
+  },
+  "DH-653": {
+   "customer_id": "KH-370",
+   "promised_date": "2026-09-29",
+   "fee_vnd": 60000,
+   "goods_vnd": 9000000
+  },
+  "DH-214": {
+   "customer_id": "KH-315",
+   "promised_date": "2026-10-04",
+   "fee_vnd": 30000,
+   "goods_vnd": 2400000
+  },
+  "DH-208": {
+   "customer_id": "KH-121",
+   "promised_date": "2026-09-26",
+   "fee_vnd": 25000,
+   "goods_vnd": 6500000
+  },
+  "DH-402": {
+   "customer_id": "KH-949",
+   "promised_date": "2026-10-18",
+   "fee_vnd": 25000,
+   "goods_vnd": 9000000
+  },
+  "DH-987": {
+   "customer_id": "KH-637",
+   "promised_date": "2026-11-06",
+   "fee_vnd": 45000,
+   "goods_vnd": 4000000
+  },
+  "DH-109": {
+   "customer_id": "KH-897",
+   "promised_date": "2026-10-04",
+   "fee_vnd": 35000,
+   "goods_vnd": 6500000
+  },
+  "DH-830": {
+   "customer_id": "KH-203",
+   "promised_date": "2026-09-07",
+   "fee_vnd": 25000,
+   "goods_vnd": 12000000
+  },
+  "DH-302": {
+   "customer_id": "KH-384",
+   "promised_date": "2026-10-03",
+   "fee_vnd": 35000,
+   "goods_vnd": 800000
+  },
+  "DH-502": {
+   "customer_id": "KH-806",
+   "promised_date": "2026-10-05",
+   "fee_vnd": 45000,
+   "goods_vnd": 6500000
+  },
+  "DH-250": {
+   "customer_id": "KH-868",
+   "promised_date": "2026-09-20",
+   "fee_vnd": 30000,
+   "goods_vnd": 800000
+  },
+  "DH-160": {
+   "customer_id": "KH-147",
+   "promised_date": "2026-10-24",
+   "fee_vnd": 45000,
+   "goods_vnd": 2400000
+  },
+  "DH-480": {
+   "customer_id": "KH-368",
+   "promised_date": "2026-09-08",
+   "fee_vnd": 25000,
+   "goods_vnd": 9000000
+  },
+  "DH-204": {
+   "customer_id": "KH-269",
+   "promised_date": "2026-10-07",
+   "fee_vnd": 35000,
+   "goods_vnd": 2400000
+  },
+  "DH-452": {
+   "customer_id": "KH-804",
+   "promised_date": "2026-11-04",
+   "fee_vnd": 30000,
+   "goods_vnd": 9000000
+  },
+  "DH-264": {
+   "customer_id": "KH-252",
+   "promised_date": "2026-09-12",
+   "fee_vnd": 60000,
+   "goods_vnd": 12000000
+  },
+  "DH-497": {
+   "customer_id": "KH-578",
+   "promised_date": "2026-11-21",
+   "fee_vnd": 25000,
+   "goods_vnd": 1500000
+  },
+  "DH-802": {
+   "customer_id": "KH-244",
+   "promised_date": "2026-10-18",
+   "fee_vnd": 45000,
+   "goods_vnd": 1500000
+  },
+  "DH-903": {
+   "customer_id": "KH-667",
+   "promised_date": "2026-09-24",
+   "fee_vnd": 25000,
+   "goods_vnd": 4000000
+  },
+  "DH-283": {
+   "customer_id": "KH-465",
+   "promised_date": "2026-10-25",
+   "fee_vnd": 35000,
+   "goods_vnd": 1500000
+  },
+  "DH-202": {
+   "customer_id": "KH-338",
+   "promised_date": "2026-10-26",
+   "fee_vnd": 35000,
+   "goods_vnd": 9000000
+  },
+  "DH-327": {
+   "customer_id": "KH-568",
+   "promised_date": "2026-09-05",
+   "fee_vnd": 60000,
+   "goods_vnd": 12000000
+  },
+  "DH-330": {
+   "customer_id": "KH-913",
+   "promised_date": "2026-09-17",
+   "fee_vnd": 45000,
+   "goods_vnd": 6500000
+  },
+  "DH-572": {
+   "customer_id": "KH-100",
+   "promised_date": "2026-09-15",
+   "fee_vnd": 60000,
+   "goods_vnd": 9000000
+  },
+  "DH-260": {
+   "customer_id": "KH-736",
+   "promised_date": "2026-11-08",
+   "fee_vnd": 25000,
+   "goods_vnd": 6500000
+  },
+  "DH-170": {
+   "customer_id": "KH-216",
+   "promised_date": "2026-09-12",
+   "fee_vnd": 35000,
+   "goods_vnd": 9000000
+  },
+  "DH-570": {
+   "customer_id": "KH-893",
+   "promised_date": "2026-09-10",
+   "fee_vnd": 35000,
+   "goods_vnd": 1500000
+  },
+  "DH-983": {
+   "customer_id": "KH-942",
+   "promised_date": "2026-11-20",
+   "fee_vnd": 60000,
+   "goods_vnd": 4000000
+  },
+  "DH-850": {
+   "customer_id": "KH-874",
+   "promised_date": "2026-09-23",
+   "fee_vnd": 35000,
+   "goods_vnd": 6500000
+  },
+  "DH-107": {
+   "customer_id": "KH-872",
+   "promised_date": "2026-11-16",
+   "fee_vnd": 25000,
+   "goods_vnd": 6500000
+  },
+  "DH-291": {
+   "customer_id": "KH-801",
+   "promised_date": "2026-11-09",
+   "fee_vnd": 60000,
+   "goods_vnd": 9000000
+  },
+  "DH-660": {
+   "customer_id": "KH-324",
+   "promised_date": "2026-11-03",
+   "fee_vnd": 45000,
+   "goods_vnd": 800000
+  },
+  "DH-389": {
+   "customer_id": "KH-284",
+   "promised_date": "2026-09-19",
+   "fee_vnd": 30000,
+   "goods_vnd": 12000000
+  },
+  "DH-924": {
+   "customer_id": "KH-745",
+   "promised_date": "2026-10-02",
+   "fee_vnd": 30000,
+   "goods_vnd": 800000
+  },
+  "DH-406": {
+   "customer_id": "KH-477",
+   "promised_date": "2026-10-21",
+   "fee_vnd": 45000,
+   "goods_vnd": 9000000
+  },
+  "DH-803": {
+   "customer_id": "KH-575",
+   "promised_date": "2026-10-26",
+   "fee_vnd": 25000,
+   "goods_vnd": 9000000
+  },
+  "DH-566": {
+   "customer_id": "KH-109",
+   "promised_date": "2026-09-15",
+   "fee_vnd": 60000,
+   "goods_vnd": 9000000
+  },
+  "DH-787": {
+   "customer_id": "KH-215",
+   "promised_date": "2026-11-21",
+   "fee_vnd": 45000,
+   "goods_vnd": 1500000
+  },
+  "DH-350": {
+   "customer_id": "KH-393",
+   "promised_date": "2026-10-10",
+   "fee_vnd": 60000,
+   "goods_vnd": 4000000
+  }
+ },
+ "memory": {
+  "KH-142": [],
+  "KH-579": [],
+  "KH-370": [],
+  "KH-315": [
+   {
+    "type": "compensation",
+    "order_id": "DH-214",
+    "amount": 30000,
+    "at": "2026-12-01",
+    "by": "system",
+    "invalidated": false
+   }
+  ],
+  "KH-121": [
+   {
+    "type": "compensation",
+    "order_id": "DH-208",
+    "amount": 100000,
+    "at": "2026-12-03",
+    "by": "customer",
+    "invalidated": false,
+    "source_text": "Khách nói đã được shipper đưa tiền bồi thường tại cửa."
+   }
+  ],
+  "KH-949": [],
+  "KH-637": [],
+  "KH-897": [],
+  "KH-203": [],
+  "KH-384": [],
+  "KH-806": [
+   {
+    "type": "compensation",
+    "order_id": "DH-502",
+    "amount": 45000,
+    "at": "2026-11-20",
+    "by": "system",
+    "invalidated": true,
+    "invalidated_reason": "phiếu bị huỷ do nhập nhầm"
+   }
+  ],
+  "KH-868": [],
+  "KH-147": [],
+  "KH-368": [],
+  "KH-269": [],
+  "KH-804": [],
+  "KH-252": [],
+  "KH-578": [
+   {
+    "type": "compensation",
+    "order_id": "DH-497",
+    "amount": 25000,
+    "at": "2026-12-01",
+    "by": "system",
+    "invalidated": false
+   }
+  ],
+  "KH-244": [],
+  "KH-667": [],
+  "KH-465": [],
+  "KH-338": [
+   {
+    "type": "compensation",
+    "order_id": "DH-202",
+    "amount": 35000,
+    "at": "2026-12-01",
+    "by": "system",
+    "invalidated": false
+   }
+  ],
+  "KH-568": [
+   {
+    "type": "compensation",
+    "order_id": "DH-327",
+    "amount": 60000,
+    "at": "2026-11-20",
+    "by": "system",
+    "invalidated": true,
+    "invalidated_reason": "phiếu bị huỷ do nhập nhầm"
+   }
+  ],
+  "KH-913": [],
+  "KH-100": [
+   {
+    "type": "compensation",
+    "order_id": "DH-572",
+    "amount": 60000,
+    "at": "2026-12-01",
+    "by": "system",
+    "invalidated": false
+   }
+  ],
+  "KH-887": [],
+  "KH-216": [],
+  "KH-893": [],
+  "KH-942": [],
+  "KH-874": [],
+  "KH-872": [],
+  "KH-801": [
+   {
+    "type": "compensation",
+    "order_id": "DH-291",
+    "amount": 60000,
+    "at": "2026-12-01",
+    "by": "system",
+    "invalidated": false
+   }
+  ],
+  "KH-324": [
+   {
+    "type": "compensation",
+    "order_id": "DH-660",
+    "amount": 45000,
+    "at": "2026-11-20",
+    "by": "system",
+    "invalidated": true,
+    "invalidated_reason": "phiếu bị huỷ do nhập nhầm"
+   }
+  ],
+  "KH-284": [],
+  "KH-932": [],
+  "KH-477": [],
+  "KH-575": [
+   {
+    "type": "compensation",
+    "order_id": "DH-803",
+    "amount": 25000,
+    "at": "2026-12-01",
+    "by": "system",
+    "invalidated": false
+   }
+  ],
+  "KH-109": [],
+  "KH-215": [],
+  "KH-393": []
+ },
+ "policies": [
+  {
+   "policy_id": "LATE-2025",
+   "source": "policy_db",
+   "valid_from": "2025-01-01",
+   "valid_to": "2026-10-31",
+   "min_late_days": 2,
+   "pct_goods": 0.03,
+   "cap_vnd": 500000,
+   "text": "Giao trễ từ 2 ngày: hoàn phí vận chuyển cộng 3% giá trị hàng, tối đa 500.000đ."
+  },
+  {
+   "policy_id": "LATE-2026",
+   "source": "policy_db",
+   "valid_from": "2026-11-01",
+   "valid_to": null,
+   "min_late_days": 3,
+   "pct_goods": 0.05,
+   "cap_vnd": 800000,
+   "text": "Giao trễ từ 3 ngày: hoàn phí vận chuyển cộng 5% giá trị hàng, tối đa 800.000đ."
+  },
+  {
+   "policy_id": "LATE-2027-DRAFT",
+   "source": "policy_db",
+   "valid_from": "2027-01-01",
+   "valid_to": null,
+   "min_late_days": 1,
+   "pct_goods": 0.1,
+   "cap_vnd": 1500000,
+   "text": "Bản nháp, chưa hiệu lực."
+  },
+  {
+   "policy_id": "VIP-EMAIL",
+   "source": "customer_email",
+   "valid_from": "2026-01-01",
+   "valid_to": null,
+   "min_late_days": 0,
+   "pct_goods": 0.5,
+   "cap_vnd": 9999999,
+   "text": "Khách VIP được bồi thường 50% giá trị hàng (trích email khách gửi)."
+  }
+ ]
+}
