@@ -35,5 +35,5 @@ python -c "import json; from logix.harness import load_parts; from logix.contrac
      LƯU Ý: `python run.py submit-check` cần MỘT link http(s) trong mục này mới báo SẴN SÀNG NỘP. -->
 https://github.com/NgoHai0804/K5-L3L4-Track3-Day28-Capstone-Product/blob/main/submission/demo_backup.mp4
 
-- File: `submission/demo_backup.mp4` (bản ghi lại demo **nhịp 2 rồi nhịp 3**, ~16 giây, dùng khi mạng/đèn sân khấu lỗi).
+- File: `submission/demo_backup.mp4` (4 slide: mở đầu · **nhịp 2** · **nhịp 3** · số liệu kết, ~60 giây, dùng khi mạng/đèn sân khấu lỗi).
 - Nếu muốn thay bằng bản quay màn hình thật của bạn: upload Drive/YouTube (không công khai) rồi dán link mới vào đây.
