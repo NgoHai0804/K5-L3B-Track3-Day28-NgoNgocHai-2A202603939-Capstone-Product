@@ -20,9 +20,9 @@
 | CP3: `starter/attribution.py` + `check CP3` ĐẠT + `cp3_attribution.json` | ✅ xong (commit + tag `quyloi-d28`) |
 | CP4: sửa `product/*` (B1–B5 + memory) + `starter/compare.py` + `check CP4` ĐẠT | ✅ xong (đã commit + push) |
 | CP5: `starter/readiness.py` + `READINESS.md` + cổng **READY** | ✅ xong (đã commit + push) |
-| CP6: REPORT mục 7 + DEMO_SCRIPT + INDIVIDUAL + `evaluate.py` (D 70/70) | ✅ xong (commit + tag `nop-d28`) |
-| `submit-check` | ⏳ còn 2 dòng đỏ: link video + "≥3 thành viên" (cá nhân) |
-| Việc còn lại của bạn | 🎥 quay video dự phòng · 📤 nộp link + SHA lên LMS |
+| CP6: REPORT mục 7 + DEMO_SCRIPT + INDIVIDUAL + `evaluate.py` (D 70/70) + video dự phòng | ✅ xong (commit + tag `nop-d28`) |
+| `submit-check` | ⏳ còn **1 dòng đỏ**: "TEAM.md ≥ 3 thành viên" (cá nhân) |
+| Việc còn lại của bạn | 📤 nộp link repo + SHA `4c428a4` lên LMS |
 
 ---
 
@@ -453,15 +453,15 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 
 **Checklist CP6**
 - [x] `DEMO_SCRIPT.md`: đủ 5 nhịp, có thời lượng, lệnh live, bảng Q&A
-- [ ] `DEMO_SCRIPT.md`: **dán link video dự phòng** (bạn tự quay nhịp 2 + 3)
+- [x] `DEMO_SCRIPT.md`: **link video dự phòng** đã có (`submission/demo_backup.mp4`, xem `DEMO_SCRIPT.md`)
 - [x] `INDIVIDUAL/<MSHV>.md` đã điền đủ (không còn `_(điền)_`)
 - [x] `REPORT.md` mục 1–7 điền đủ, số khớp `results/`
 - [x] `READINESS.md` điền đủ
 - [x] `python run.py all` sạch (CP1–CP5 ĐẠT, cổng READY)
 - [x] `python evaluate.py` chạy xong (D = 70/70 trên fixture công khai)
-- [ ] `python run.py submit-check` = SẴN SÀNG NỘP (hiện còn 2 dòng đỏ: link video + "TEAM.md ≥ 3 thành viên" do làm cá nhân)
+- [ ] `python run.py submit-check` = SẴN SÀNG NỘP (chỉ còn **1 dòng đỏ**: "TEAM.md ≥ 3 thành viên" — cố hữu khi làm cá nhân)
 - [x] Commit `CP6: readiness dossier and demo` + tag `nop-d28` + push
-- [ ] Nộp link repo + SHA `9e590b6d258c36751133abeb786d2abad1b6210c` lên LMS
+- [ ] Nộp link repo + SHA `4c428a4056b322c6bee873adb95c4ad574dded8c` (tag `nop-d28`) lên LMS
 
 ---
 
@@ -569,12 +569,12 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [x] `check CP5` ĐẠT · commit `CP5: ...`
 
 ### CP6
-- [x] `DEMO_SCRIPT.md` 5 nhịp + lệnh live + Q&A (chưa dán link video)
+- [x] `DEMO_SCRIPT.md` 5 nhịp + lệnh live + Q&A + link video dự phòng
 - [x] `INDIVIDUAL/<MSHV>.md` điền đủ
 - [x] `REPORT.md` + `READINESS.md` điền đủ
 - [x] `run.py all` sạch · `evaluate.py` (D 70/70)
-- [ ] `submit-check` (còn: link video + cảnh báo "≥3 thành viên" do cá nhân)
-- [x] Commit + **tag `nop-d28`** + push (SHA `9e590b6d258c36751133abeb786d2abad1b6210c`)
+- [ ] `submit-check` (chỉ còn cảnh báo "≥3 thành viên" do cá nhân)
+- [x] Commit + **tag `nop-d28`** + push (SHA `4c428a4056b322c6bee873adb95c4ad574dded8c`)
 - [ ] Nộp link repo + SHA lên LMS
 
 ### Trước khi commit (tránh mất điểm)
