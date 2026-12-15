@@ -19,7 +19,8 @@
 | CP2: `starter/full_chain.py` + `check CP2` ĐẠT + `cp2_chain.json` | ✅ xong (chưa commit) |
 | CP3: `starter/attribution.py` + `check CP3` ĐẠT + `cp3_attribution.json` | ✅ xong (chưa commit/tag) |
 | CP4: sửa `product/*` (B1–B5 + memory) + `starter/compare.py` + `check CP4` ĐẠT | ✅ xong (chưa commit) |
-| CP5 → CP6 | ⏳ chưa bắt đầu |
+| CP5: `starter/readiness.py` + `READINESS.md` + cổng **READY** | ✅ xong (chưa commit) |
+| CP6 | ⏳ chưa bắt đầu |
 
 ---
 
@@ -396,12 +397,12 @@ Trả `{"decision": "READY"|"HOLD"|"ROLLBACK", "blocked": [Gx...], "checks": {Gx
 > Cổng có thể ra `HOLD` dù mọi test qua (ví dụ chưa viết giới hạn đã biết). Đó là cổng làm **đúng** việc.
 
 **Checklist CP5**
-- [ ] G0 xét trước tiên, trả ROLLBACK đúng
-- [ ] `blocked` liệt kê HẾT quy tắc bị chặn theo thứ tự G1→G7
-- [ ] Đủ 6 hàm phụ
-- [ ] `READINESS.md` điền đủ, **≥ 3 giới hạn**, có rollback (bước/người/thời gian)
-- [ ] `python run.py check CP5` **ĐẠT**
-- [ ] `results/cp5_readiness.json` khớp quyết định trong READINESS.md
+- [x] G0 xét trước tiên, trả ROLLBACK đúng
+- [x] `blocked` liệt kê HẾT quy tắc bị chặn theo thứ tự G1→G7
+- [x] Đủ 6 hàm phụ
+- [x] `READINESS.md` điền đủ, **≥ 3 giới hạn** (5 giới hạn), có rollback (bước/người/thời gian)
+- [x] `python run.py check CP5` **ĐẠT** (12 test)
+- [x] `results/cp5_readiness.json` khớp quyết định trong READINESS.md (READY)
 - [ ] Commit `CP5: readiness gate`
 
 ---
@@ -559,8 +560,8 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [x] `check CP4` ĐẠT
 
 ### CP5
-- [ ] `readiness.py`: 6 hàm
-- [ ] `READINESS.md` đủ (≥3 giới hạn + rollback)
+- [x] `readiness.py`: 6 hàm
+- [x] `READINESS.md` đủ (5 giới hạn + rollback)
 - [ ] `check CP5` ĐẠT · commit `CP5: ...`
 
 ### CP6

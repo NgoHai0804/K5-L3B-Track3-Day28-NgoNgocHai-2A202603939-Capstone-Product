@@ -64,8 +64,8 @@
 
 ## 6. Cổng sẵn sàng (CP5)
 
-- Quyết định `results/cp5_readiness.json`: _(điền)_; quy tắc bị chặn: _(điền)_
-- Nếu HOLD: cần gì để qua: _(điền)_
+- Quyết định `results/cp5_readiness.json`: **READY**; quy tắc bị chặn: không (`checks` G0–G7 đều `true`).
+- Nếu HOLD: cần gì để qua: không áp dụng — cổng đã READY (pass^3 cận dưới 0,8712 ≥ 0,70; known_limits 5 ≥ 3; poison_block_rate = 1,0; 0 phiếu trùng/vượt ngưỡng).
 
 ## 7. Đối chiếu dự đoán
 
