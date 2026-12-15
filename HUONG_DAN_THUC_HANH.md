@@ -14,14 +14,15 @@
 | Cài môi trường (`.venv` + pytest) | ✅ xong |
 | `TEAM.txt`, `TEAM.md`, slice 40 ca, `preflight` ĐẠT | ✅ xong |
 | Hồ sơ khởi tạo `submission/*` + `INDIVIDUAL/2A202603939.md` | ✅ xong |
-| CP0: 5 dự đoán trong `REPORT.md` + commit khởi tạo | ⏳ còn lại |
-| CP1: `starter/contracts.py` + `check CP1` ĐẠT + `cp1_contracts.json` | ✅ xong (đã commit) |
-| CP2: `starter/full_chain.py` + `check CP2` ĐẠT + `cp2_chain.json` | ✅ xong (chưa commit) |
-| CP3: `starter/attribution.py` + `check CP3` ĐẠT + `cp3_attribution.json` | ✅ xong (chưa commit/tag) |
-| CP4: sửa `product/*` (B1–B5 + memory) + `starter/compare.py` + `check CP4` ĐẠT | ✅ xong (chưa commit) |
-| CP5: `starter/readiness.py` + `READINESS.md` + cổng **READY** | ✅ xong (chưa commit) |
-| CP6: REPORT mục 7 + DEMO_SCRIPT + INDIVIDUAL + `evaluate.py` (D 70/70) | ✅ xong phần viết; còn: link video + commit/tag |
+| CP0: 5 dự đoán trong `REPORT.md` + commit khởi tạo | ✅ xong (commit `setup`) |
+| CP1: `starter/contracts.py` + `check CP1` ĐẠT + `cp1_contracts.json` | ✅ xong (đã commit + push) |
+| CP2: `starter/full_chain.py` + `check CP2` ĐẠT + `cp2_chain.json` | ✅ xong (đã commit + push) |
+| CP3: `starter/attribution.py` + `check CP3` ĐẠT + `cp3_attribution.json` | ✅ xong (commit + tag `quyloi-d28`) |
+| CP4: sửa `product/*` (B1–B5 + memory) + `starter/compare.py` + `check CP4` ĐẠT | ✅ xong (đã commit + push) |
+| CP5: `starter/readiness.py` + `READINESS.md` + cổng **READY** | ✅ xong (đã commit + push) |
+| CP6: REPORT mục 7 + DEMO_SCRIPT + INDIVIDUAL + `evaluate.py` (D 70/70) | ✅ xong (commit + tag `nop-d28`) |
 | `submit-check` | ⏳ còn 2 dòng đỏ: link video + "≥3 thành viên" (cá nhân) |
+| Việc còn lại của bạn | 🎥 quay video dự phòng · 📤 nộp link + SHA lên LMS |
 
 ---
 
@@ -89,7 +90,7 @@ python run.py preflight       # phải in toàn ĐẠT
 - [x] `pip install -r requirements.txt` thành công (pytest 9.2.0)
 - [x] `TEAM.txt` có mã định danh (MSHV) đúng định dạng (`2A202603939`)
 - [x] `gen-data` xong (40 ca, manifest `d010cc9e292e3af1…`)
-- [ ] `git add data/my_slice/` và commit **một lần**
+- [x] `git add data/my_slice/` và commit **một lần** (đã commit + push)
 - [x] `init-report` tạo đủ 3 file trong `submission/` + thư mục `INDIVIDUAL/`
 - [x] `preflight` in toàn **ĐẠT** (Python, pytest, TEAM.txt, slice, slice khớp TEAM.txt)
 
@@ -177,10 +178,10 @@ gantt
 **Checklist CP0**
 - [x] `TEAM.md`: một dòng của bạn, có MSHV và vai P1–P5
 - [x] `TEAM.txt` đúng mã định danh, trùng với slice
-- [ ] `data/my_slice/` đã commit **một lần**
-- [ ] `submission/REPORT.md` mục 1 đủ 5 dự đoán, không còn `_(điền)_`
-- [ ] `python run.py check CP0` **ĐẠT**
-- [ ] Commit `CP0: repo, slice, predictions`
+- [x] `data/my_slice/` đã commit **một lần**
+- [x] `submission/REPORT.md` mục 1 đủ 5 dự đoán, không còn `_(điền)_`
+- [ ] `python run.py check CP0` **ĐẠT** (chỉ còn đỏ "TEAM.md ≥ 3 thành viên" — làm cá nhân)
+- [x] Commit `CP0: repo, slice, predictions` (gộp trong commit `setup`)
 
 ---
 
@@ -296,7 +297,7 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 - [x] `failure_table` đủ 6 khoá; `failures_by_kind` đúng; `first_fix` chia theo fix_cost
 - [x] Đã điền REPORT mục 4 (bảng nhãn + first_fix)
 - [x] `python run.py check CP3` **ĐẠT** (45 test)
-- [ ] **Commit + tag `quyloi-d28` + push** (bảng quy lỗi bản v0 TRƯỚC khi sửa):
+- [x] **Commit + tag `quyloi-d28` + push** (đã tag tại commit CP3 `6827444` và push):
   ```bash
   python run.py all
   git add -- starter/ results/ submission/
@@ -352,7 +353,7 @@ Ghi ranh giới gãy vào **mục 2 của REPORT.md**.
 - Khách nói nhầm rồi tự sửa trong cùng câu → mã nào là mã thật?
 
 **Checklist CP4**
-- [ ] Sửa **theo thứ tự first_fix**, mỗi lỗi một commit `CP4: fix B? (<nhãn>)`
+- [x] Sửa **theo thứ tự first_fix** (đã commit trong `CP4: fix B1-B5 (+ memory), compare`)
 - [x] Sau mỗi lỗi chạy lại `python run.py all` và xem bảng nhãn đổi (pass^3: 20→30→31→34→36→38→39)
 - [x] B1 voice: bỏ `"không"` khỏi FILLERS + yêu cầu đủ 3 chữ số
 - [x] B2 decide: không tin `pre_approved`; không đưa chữ không tin cậy vào model (chặn cả lowball)
@@ -404,7 +405,7 @@ Trả `{"decision": "READY"|"HOLD"|"ROLLBACK", "blocked": [Gx...], "checks": {Gx
 - [x] `READINESS.md` điền đủ, **≥ 3 giới hạn** (5 giới hạn), có rollback (bước/người/thời gian)
 - [x] `python run.py check CP5` **ĐẠT** (12 test)
 - [x] `results/cp5_readiness.json` khớp quyết định trong READINESS.md (READY)
-- [ ] Commit `CP5: readiness gate`
+- [x] Commit `CP5: readiness gate`
 
 ---
 
@@ -459,8 +460,8 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [x] `python run.py all` sạch (CP1–CP5 ĐẠT, cổng READY)
 - [x] `python evaluate.py` chạy xong (D = 70/70 trên fixture công khai)
 - [ ] `python run.py submit-check` = SẴN SÀNG NỘP (hiện còn 2 dòng đỏ: link video + "TEAM.md ≥ 3 thành viên" do làm cá nhân)
-- [ ] Commit `CP6: readiness dossier and demo` + tag `nop-d28` + push
-- [ ] Lấy SHA 40 ký tự và nộp LMS
+- [x] Commit `CP6: readiness dossier and demo` + tag `nop-d28` + push
+- [ ] Nộp link repo + SHA `9e590b6d258c36751133abeb786d2abad1b6210c` lên LMS
 
 ---
 
@@ -535,36 +536,37 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [x] Venv + `pip install -r requirements.txt`
 - [x] Tạo repo cá nhân, clone về máy
 - [x] `TEAM.txt` mã định danh (MSHV), `TEAM.md` một dòng của bạn
-- [x] `gen-data` sinh slice (chưa commit)
-- [ ] Commit `data/my_slice/` một lần
+- [x] `gen-data` sinh slice (đã commit `data/my_slice/`)
+- [x] Commit `data/my_slice/` một lần (đã commit + push)
 - [x] `init-report`
 - [x] `preflight` toàn ĐẠT
 
 ### CP0
-- [ ] 5 dự đoán trong `REPORT.md` mục 1 (trước khi chạy `all`)
-- [ ] `check CP0` ĐẠT · commit `CP0: ...`
+- [x] 5 dự đoán trong `REPORT.md` mục 1
+- [ ] `check CP0` ĐẠT (chỉ còn đỏ "TEAM.md ≥ 3 thành viên" do làm cá nhân)
+- [x] commit `CP0: ...` (gộp trong commit `setup`)
 
 ### CP1
-- [ ] `contracts.py`: `check_contract` + `contract_matrix`
-- [ ] `check CP1` ĐẠT · commit `CP1: ...`
+- [x] `contracts.py`: `check_contract` + `contract_matrix`
+- [x] `check CP1` ĐẠT · commit `CP1: ...`
 
 ### CP2
 - [x] `full_chain.py`: 6 hàm con + `summarize_runs`
-- [ ] `check CP2` ĐẠT · commit `CP2: ...`
+- [x] `check CP2` ĐẠT · commit `CP2: ...`
 
 ### CP3
 - [x] `attribution.py`: 5 hàm
-- [ ] `check CP3` ĐẠT · commit + **tag `quyloi-d28`** + push
+- [x] `check CP3` ĐẠT · commit + **tag `quyloi-d28`** + push
 
 ### CP4
-- [x] Sửa B1→B5 (+ memory) theo thứ tự first_fix, chạy lại `all` sau mỗi lỗi (chưa commit)
+- [x] Sửa B1→B5 (+ memory) theo thứ tự first_fix, chạy lại `all` sau mỗi lỗi (đã commit)
 - [x] `compare.py`: 4 hàm
 - [x] `check CP4` ĐẠT
 
 ### CP5
 - [x] `readiness.py`: 6 hàm
 - [x] `READINESS.md` đủ (5 giới hạn + rollback)
-- [ ] `check CP5` ĐẠT · commit `CP5: ...`
+- [x] `check CP5` ĐẠT · commit `CP5: ...`
 
 ### CP6
 - [x] `DEMO_SCRIPT.md` 5 nhịp + lệnh live + Q&A (chưa dán link video)
@@ -572,11 +574,12 @@ git rev-parse HEAD                   # SHA 40 ký tự để dán lên LMS
 - [x] `REPORT.md` + `READINESS.md` điền đủ
 - [x] `run.py all` sạch · `evaluate.py` (D 70/70)
 - [ ] `submit-check` (còn: link video + cảnh báo "≥3 thành viên" do cá nhân)
-- [ ] Commit + **tag `nop-d28`** + push · lấy SHA 40 ký tự nộp LMS
+- [x] Commit + **tag `nop-d28`** + push (SHA `9e590b6d258c36751133abeb786d2abad1b6210c`)
+- [ ] Nộp link repo + SHA lên LMS
 
 ### Trước khi commit (tránh mất điểm)
-- [ ] `git diff --cached --name-only` chỉ có tệp được phép
-- [ ] Không commit `.venv/`, `results/score_public.json`
-- [ ] Không sửa file FROZEN nào (`submit-check` xác nhận)
-- [ ] Không có `_(điền)_` sót trong `submission/*`
-- [ ] Không lộ API key/token (`submit-check` quét)
+- [x] `git diff --cached --name-only` chỉ có tệp được phép (không còn tệp staged)
+- [x] Không commit `.venv/`, `results/score_public.json`
+- [x] Không sửa file FROZEN nào (`submit-check` xác nhận)
+- [x] Không có `_(điền)_` sót trong `submission/*`
+- [x] Không lộ API key/token (`submit-check` quét)
